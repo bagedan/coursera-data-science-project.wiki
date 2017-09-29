@@ -18,6 +18,7 @@ We study the correlation based on the 2 hypothesis:
 Based on the two hypothesis, we designed the linear model for the analysis:
 
 ![](https://github.com/bagedan/coursera-data-science-project/blob/master/images/1.png)
+
 For which, y represents the yearly rice production data vector, x represents the VHI values of SK’s different locations. Our task is to find the correct weights w vector  which could make the x fit y. 
 
 To implement this approach, we need to 
@@ -34,6 +35,7 @@ Downloading the data from the objective websites is not complicated but time con
 This is the actually the most complex step during our experiments. The download images do not tell us which part of the pixels refer to SK. We have to use some programmatic tricks to find out all the pixels that belong to SK in the VHI images. When examined several VHI images, we found that all of them are in the same size. Thus, if we find the indexes of the pixels in one image, we could find the corresponding ones in all. 
 
 Firstly, we picked one VHI image and used some painting tools such as windows paint to clarify the border of SK. Actually, we only needed to mark the border between South Korea and North Korea. Notice that, the VHI image is only filled in black, white and grey. We must draw the border in another independent color channel such as red. The border drawn is shown as following figure:
+
 ![](https://github.com/bagedan/coursera-data-science-project/blob/master/images/2.png)
 
 Secondly, we found that the VHI values which fall in the sea is always 0. Luckily, SK is surrounded by North Korea and sea. So we could easily set the conditions in which we could indicate the SK pixel that belongs to SK should satisfy:
@@ -43,6 +45,7 @@ Secondly, we found that the VHI values which fall in the sea is always 0. Luckil
 
 
 By the conditions, we built a python program to extract all the pixels. The code is shown in the our github project with name of index_extraction.py. Finally, we extract 8273 pixels that belong to SK. The result is shown in the following figure. 
+
 ![](https://github.com/bagedan/coursera-data-science-project/blob/master/images/3.png)
 
 ## Build and train the linear regression model
@@ -52,6 +55,7 @@ For simplicity, we use the python module sklearn to build the linear regression 
 After the training process, we got the coefficient weights with length of 8327 of the linear regression model. The greater coefficient weight implies greater impact of this location for the yearly production value. 
 
 Next, we normalized the coefficient weights to (0,1), and marked them on the map of SK in green color. If the pixel has more greenness, it could have greater impact on the production value. The final output is shown in the following figure:
+
 ![](https://github.com/bagedan/coursera-data-science-project/blob/master/images/4.png)
 
 Let’s take a look at the figure, we could find the general phenomenon that the coastal areas of SK could have greater impact on the production value. This reveals actually the population distribution of SK. 
@@ -61,12 +65,18 @@ Something more interesting, we also circled the two greenest areas concluded by 
 A possible explanation for this result is that, the crops near the huge city of SK could have greater impact on the yearly production sales. 
 
 ![](https://github.com/bagedan/coursera-data-science-project/blob/master/images/5.png)
+
 # Experiment environment
 Macbook pro 14
+
 Pycharm 2016
+
 Scipy 0.19.1
+
 Scikit-learn 0.19.0
+
 Scikit-image 0.13.0
+
 Numpy 1.13.0
 
 
