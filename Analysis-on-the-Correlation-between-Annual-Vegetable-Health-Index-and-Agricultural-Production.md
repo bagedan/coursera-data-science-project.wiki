@@ -17,7 +17,7 @@ We study the correlation based on the 2 hypothesis:
 
 Based on the two hypothesis, we designed the linear model for the analysis:
 
-![](https://github.com/bagedan/coursera-data-science-project/blob/master/images/1.png)
+![](https://github.com/bagedan/coursera-data-science-project/blob/master/images/1.png){:height="100px" width="100px"}
 
 For which, y represents the yearly rice production data vector, x represents the VHI values of SK’s different locations. Our task is to find the correct weights w vector  which could make the x fit y. 
 
@@ -46,7 +46,7 @@ Secondly, we found that the VHI values which fall in the sea is always 0. Luckil
 
 By the conditions, we built a python program to extract all the pixels. The code is shown in the our github project with name of index_extraction.py. Finally, we extract 8273 pixels that belong to SK. The result is shown in the following figure. 
 
-![](https://github.com/bagedan/coursera-data-science-project/blob/master/images/3.png = 250x250)
+![](https://github.com/bagedan/coursera-data-science-project/blob/master/images/3.png)
 
 ## Build and train the linear regression model
 For simplicity, we use the python module sklearn to build the linear regression model. The code is shown in file analysis_field.py which is presented in our github project. 
