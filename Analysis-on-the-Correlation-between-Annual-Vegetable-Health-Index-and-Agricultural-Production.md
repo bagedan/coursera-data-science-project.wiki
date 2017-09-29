@@ -56,7 +56,7 @@ After the training process, we got the coefficient weights with length of 8327 o
 
 Next, we normalized the coefficient weights to (0,1), and marked them on the map of SK in green color. If the pixel has more greenness, it could have greater impact on the production value. The final output is shown in the following figure:
 
-![](https://github.com/bagedan/coursera-data-science-project/blob/master/images/4.png)
+<img src="https://github.com/bagedan/coursera-data-science-project/blob/master/images/4.png" width="400">
 
 Let’s take a look at the figure, we could find the general phenomenon that the coastal areas of SK could have greater impact on the production value. This reveals actually the population distribution of SK. 
 
@@ -64,7 +64,7 @@ Something more interesting, we also circled the two greenest areas concluded by 
 
 A possible explanation for this result is that, the crops near the huge city of SK could have greater impact on the yearly production sales. 
 
-![](https://github.com/bagedan/coursera-data-science-project/blob/master/images/5.png)
+<img src="https://github.com/bagedan/coursera-data-science-project/blob/master/images/5.png" width="400">
 
 # Experiment environment
 Macbook pro 14
