@@ -36,7 +36,7 @@ This is the actually the most complex step during our experiments. The download 
 
 Firstly, we picked one VHI image and used some painting tools such as windows paint to clarify the border of SK. Actually, we only needed to mark the border between South Korea and North Korea. Notice that, the VHI image is only filled in black, white and grey. We must draw the border in another independent color channel such as red. The border drawn is shown as following figure:
 
-![](https://github.com/bagedan/coursera-data-science-project/blob/master/images/2.png)
+<img src="https://github.com/bagedan/coursera-data-science-project/blob/master/images/2.png" width="150">
 
 Secondly, we found that the VHI values which fall in the sea is always 0. Luckily, SK is surrounded by North Korea and sea. So we could easily set the conditions in which we could indicate the SK pixel that belongs to SK should satisfy:
 1.	is under the red border that we drew.  
