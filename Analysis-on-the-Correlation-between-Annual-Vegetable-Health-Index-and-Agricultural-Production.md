@@ -46,7 +46,7 @@ Secondly, we found that the VHI values which fall in the sea is always 0. Luckil
 
 By the conditions, we built a python program to extract all the pixels. The code is shown in the our github project with name of index_extraction.py. Finally, we extract 8273 pixels that belong to SK. The result is shown in the following figure. 
 
-![](https://github.com/bagedan/coursera-data-science-project/blob/master/images/3.png)
+![](https://github.com/bagedan/coursera-data-science-project/blob/master/images/3.png = 250x250)
 
 ## Build and train the linear regression model
 For simplicity, we use the python module sklearn to build the linear regression model. The code is shown in file analysis_field.py which is presented in our github project. 
