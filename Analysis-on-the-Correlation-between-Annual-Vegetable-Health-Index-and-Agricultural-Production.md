@@ -17,7 +17,7 @@ We study the correlation based on the 2 hypothesis:
 
 Based on the two hypothesis, we designed the linear model for the analysis:
 
-<img src="https://github.com/bagedan/coursera-data-science-project/blob/master/images/1.png" width="200">
+<img src="https://github.com/bagedan/coursera-data-science-project/blob/master/images/1.png" width="150">
 
 For which, y represents the yearly rice production data vector, x represents the VHI values of SK’s different locations. Our task is to find the correct weights w vector  which could make the x fit y. 
 
